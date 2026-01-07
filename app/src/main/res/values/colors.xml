@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="primary">#FFD54F</color>
+    <color name="Secondary">#FF8A65</color>
+    <color name="habit">#D3917D</color>
+    <color name="accent">#212121</color>
+    <color name="orange">#EBE5E5</color>
+    <color name="lightorange">#E4B9AD</color>
+
+    <color name="red">#F44336</color>
+
+
+</resources>

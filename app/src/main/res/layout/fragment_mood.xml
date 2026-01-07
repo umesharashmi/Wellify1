@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/design_default_color_background"
+    android:padding="16dp">
+
+
+    <!-- 🌟 Mood Journal Heading -->
+    <TextView
+        android:id="@+id/moodJournalHeading"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:text="Mood Journal"
+        android:textColor="@color/primary"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+
+    <!-- Note Input -->
+    <EditText
+        android:id="@+id/noteEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:backgroundTint="@color/Secondary"
+        android:hint="Add a note (optional)"
+        android:padding="12dp"
+        android:textColor="@color/accent"
+        android:textColorHint="@color/Secondary" />
+
+    <!-- Mood Buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:weightSum="4"
+        android:layout_marginBottom="16dp">
+
+        <Button
+            android:id="@+id/btnHappy"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:backgroundTint="@color/Secondary"
+            android:text="😊"
+            android:textColor="@color/white"
+            android:textSize="20sp" />
+
+        <Button
+            android:id="@+id/btnSad"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:text="😢"
+            android:textColor="@color/white"
+            android:textSize="20sp"
+            android:backgroundTint="@color/Secondary" />
+
+        <Button
+            android:id="@+id/btnAngry"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:text="😡"
+            android:textColor="@color/white"
+            android:textSize="20sp"
+            android:backgroundTint="@color/Secondary" />
+
+        <Button
+            android:id="@+id/btnLove"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:text="😍"
+            android:textColor="@color/white"
+            android:textSize="20sp"
+            android:backgroundTint="@color/Secondary" />
+    </LinearLayout>
+
+    <!-- RecyclerView -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/moodRecycler"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@color/white"
+        android:backgroundTint="@color/white"
+        android:clipToPadding="false"
+        android:paddingBottom="16dp" />
+</LinearLayout>
